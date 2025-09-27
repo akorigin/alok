@@ -1,0 +1,55 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    body {
+      margin: 0; padding: 2rem;
+      font-family: 'Poppins', sans-serif;
+      background: #f0f4ff;
+      color: #222;
+      max-width: 850px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+    h1 {
+      font-weight: 700;
+      text-align: center;
+      color: #5b3e96;
+      margin-bottom: 30px;
+    }
+    .academic-section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 5px 12px rgba(109, 98, 210, 0.2);
+      padding: 24px 32px;
+      margin-bottom: 30px;
+    }
+    .academic-section h2 {
+      margin-top: 0;
+      font-weight: 600;
+      color: #764ba2;
+      border-bottom: 2px solid #9376b9;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .institute, .degree, .year, .achievements {
+      margin-bottom: 10px;
+    }
+    .achievements ul {
+      margin-top: 8px;
+      padding-left: 20px;
+    }
+    a.back {
+      display: inline-block;
+      margin-top: 30px;
+      font-weight: 600;
+      color: #764ba2;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 36px;
+      border: 2px solid #764ba2;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    a.back:hover {
+      background-color: #764ba2;
+      color: white;
+    }

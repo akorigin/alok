@@ -1,0 +1,70 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap');
+    body {
+      margin: 0; padding: 2rem;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      color: #442c2e;
+      max-width: 850px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+    h1 {
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #834c69;
+    }
+    .hobby-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .hobby {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(131,76,105,0.25);
+      max-width: 250px;
+      flex: 1 1 220px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .hobby:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(131,76,105,0.4);
+    }
+    .emoji {
+      font-size: 3rem;
+      margin-bottom: 0.75rem;
+    }
+    .title {
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+      color: #5f374f;
+    }
+    .desc {
+      font-size: 0.95rem;
+      color: #5a3d46;
+    }
+    a.back {
+      display: inline-block;
+      margin-top: 30px;
+      font-weight: 600;
+      color: #834c69;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 36px;
+      border: 2px solid #834c69;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    a.back:hover {
+      background-color: #834c69;
+      color: white;
+    }
